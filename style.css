@@ -181,3 +181,32 @@ h2 { font-size: clamp(2rem, 4vw, 3.25rem); letter-spacing: -.04em; }
 @media (max-width: 30rem) {
   .hero-actions { flex-direction: column; }
 }
+
+/* Responsive refinements: preserve desktop design. */
+@media (max-width: 64rem) {
+  .header-inner { flex-wrap: wrap; }
+  .header-inner nav { gap: .25rem 1rem; }
+}
+@media (max-width: 48rem) {
+  .wrap { width: calc(100% - 2rem); }
+  .header-inner { gap: .75rem; }
+  .brand { flex: 1; min-width: 0; font-size: 1rem; gap: .5rem; }
+  .brand small { font-size: .7rem; }
+  .menu-toggle { flex: none; min-height: 44px; }
+  #primary-nav { flex-direction: column; align-items: stretch; gap: 0; }
+  #primary-nav a { min-height: 44px; padding: .75rem .25rem; }
+  .hero-inner { padding-block: 3rem; }
+  h1 { font-size: clamp(1.9rem, 7vw, 3rem); }
+  h2 { font-size: clamp(1.65rem, 6vw, 2.5rem); }
+  .hero p { font-size: 1rem; }
+  .hero-actions { flex-direction: column; }
+  .hero-actions .button { width: 100%; text-align: center; min-height: 44px; }
+  .section { padding-block: 2.5rem; }
+  .about-intro { gap: 1.5rem; }
+  .section-grid > :is(.highway-feature, .structural-feature, .service-feature) { grid-template-columns: minmax(0, 1fr); }
+  .highway-feature img { aspect-ratio: 16 / 9; object-fit: cover; }
+  .section-grid > li, .about-copy, .overview > *, .project-list li > * { min-width: 0; overflow-wrap: anywhere; }
+  .project-list li { grid-template-columns: minmax(0, 1fr); }
+  .project-groups summary { min-height: 44px; }
+  .footer-inner, .site-footer address { flex-direction: column; align-items: flex-start; }
+}
